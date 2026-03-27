@@ -1,0 +1,21 @@
+{
+  "name": "pageobject",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "navigation_e2e.spec.cy.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "api:test": "bru run bruno --env local",
+    "api:test:watch": "bru run bruno --env local --watch",
+    "cypress": "cypress open",
+    "cypress:headless": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^15.11.0"
+  }
+  
+}
+

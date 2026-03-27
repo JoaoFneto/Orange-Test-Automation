@@ -1,0 +1,24 @@
+System proxy detection failed after 615ms: Windows proxy detection failed: No Windows proxy configuration found
+Error getting system proxy: Error: Windows proxy detection failed: No Windows proxy configuration found
+    at WindowsProxyResolver.detect (C:\Users\joaoneto\AppData\Roaming\npm\node_modules\@usebruno\cli\node_modules\@usebruno\requests\dist\cjs\index.js:98:124399)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async SystemProxyResolver.detectByPlatform (C:\Users\joaoneto\AppData\Roaming\npm\node_modules\@usebruno\cli\node_modules\@usebruno\requests\dist\cjs\index.js:98:133452)
+    at async SystemProxyResolver.detectSystemProxy (C:\Users\joaoneto\AppData\Roaming\npm\node_modules\@usebruno\cli\node_modules\@usebruno\requests\dist\cjs\index.js:98:133144)
+    at async SystemProxyResolver.getSystemProxy (C:\Users\joaoneto\AppData\Roaming\npm\node_modules\@usebruno\cli\node_modules\@usebruno\requests\dist\cjs\index.js:98:133025)
+    at async getSystemProxy (C:\Users\joaoneto\AppData\Roaming\npm\node_modules\@usebruno\cli\node_modules\@usebruno\requests\dist\cjs\index.js:98:134299)
+    at async Object.handler (C:\Users\joaoneto\AppData\Roaming\npm\node_modules\@usebruno\cli\src\commands\run.js:778:40)
+
+📊 Execution Summary
+┌───────────────┬────────┐
+│ Metric        │ Result │
+├───────────────┼────────┤
+│ Status        │ ✓ PASS │
+├───────────────┼────────┤
+│ Requests      │   0    │
+├───────────────┼────────┤
+│ Tests         │  0/0   │
+├───────────────┼────────┤
+│ Assertions    │  0/0   │
+├───────────────┼────────┤
+│ Duration (ms) │   0    │
+└───────────────┴────────┘
