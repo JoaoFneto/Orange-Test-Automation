@@ -14,8 +14,7 @@
     "cypress:headless": "cypress run"
   },
   "devDependencies": {
-    "cypress": "^15.11.0"
+    "cypress": "^15.11.0",
+    "dotenv": "^17.4.2"
   }
-  
 }
-

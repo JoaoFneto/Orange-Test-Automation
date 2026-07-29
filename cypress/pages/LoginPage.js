@@ -1,10 +1,10 @@
 class LoginPage {
 
     username() {
-        cy.get('[name="username"]', {timeout: 20000 }).type('Admin')
+        cy.get('[name="username"]', {timeout: 20000 }).type(Cypress.env('ORANGE_USER'))
     }
     password() {
-        cy.get('[name="password"]').type('admin123')
+        cy.get('[name="password"]').type(Cypress.env('ORANGE_PASSWORD'), {log: false})
     }
     buttonLogin() {
         cy.contains('button', ' Login ').click()

@@ -1,12 +1,12 @@
-const { defineConfig } = require("cypress");
+const { defineConfig } = require('cypress')
+require('dotenv').config()
 
 module.exports = defineConfig({
-  allowCypressEnv: false,
-
   e2e: {
-    baseUrl:'https://opensource-demo.orangehrmlive.com/web/index.php/',
+    baseUrl:process.env.ORANGE_BASEURL,
     setupNodeEvents(on, config) {
-      // implement node event listeners here
-    },
-  },
-});
+      config.env = { ...config.env, ...process.env }
+      return config
+    }
+  }
+})
